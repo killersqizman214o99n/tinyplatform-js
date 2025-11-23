@@ -1,0 +1,2 @@
+# tinyplatform-js
+Python script
